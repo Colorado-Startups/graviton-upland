@@ -1,6 +1,6 @@
 ---
 name: Site or MCP problem
-about: A page on aeroplateau.co, or a tool of its /mcp server, is broken or shows something wrong.
+about: A page on graviton-upland.coloradostartups.org, or a tool of its /mcp server, is broken or shows something wrong.
 title: "[site] "
 labels: ["site"]
 ---

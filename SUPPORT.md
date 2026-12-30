@@ -1,6 +1,6 @@
 # Support
 
-Aero Plateau (`aeroplateau.co`) follows the 4-highway loop (I-70, E-470, I-25, and I-225) through Buckley Space Force Base to Centennial Airport, with DIA and Colorado Air and Space Port nearby. Help here covers regional facts, organisations, and repository tooling.
+Graviton Upland (`graviton-upland.coloradostartups.org`) follows the 4-highway loop (I-70, E-470, I-25, and I-225) through Buckley Space Force Base to Centennial Airport, with DIA and Colorado Air and Space Port nearby. Help here covers regional facts, organisations, and repository tooling.
 
 ```mermaid
 flowchart LR
@@ -12,8 +12,8 @@ flowchart LR
 
 | You have | Go to |
 | --- | --- |
-| A question | [Discussions](https://github.com/Colorado-Startups/aero-plateau/discussions), in Q&A |
-| An idea | [Discussions](https://github.com/Colorado-Startups/aero-plateau/discussions), in Ideas |
+| A question | [Discussions](https://github.com/Colorado-Startups/graviton-upland/discussions), in Q&A |
+| An idea | [Discussions](https://github.com/Colorado-Startups/graviton-upland/discussions), in Ideas |
 | A regional fact or claim correction | The **Claim correction** issue form, with a public source |
 | An organisation that belongs on the map | The **Add your organisation** issue form, with a public source |
 | A page that is hard to see, hear, read or use | The **Accessibility problem** issue form |

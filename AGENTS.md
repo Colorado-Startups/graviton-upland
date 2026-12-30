@@ -8,7 +8,7 @@ Instructions for every coding agent in this repo. OpenCode reads this file, and 
 | Joint project | [`Colorado-Startups/antigravity-craft`](https://github.com/Colorado-Startups/antigravity-craft) ([Board #67](https://github.com/orgs/Colorado-Startups/projects/67)): open-source silent, solid-state, field-propulsion flying craft under Three-Clock and Null-Test Scientific Honesty |
 | Core and nearby cities | Core: Centennial, Lone Tree, Greenwood Village. Nearby: Watkins, Parker, Englewood, Littleton, Highlands Ranch, Castle Rock |
 | Next work | [Board #25](https://github.com/orgs/Colorado-Startups/projects/25). Track work with `Refs #N` until the wave completes |
-| Design system | Light-only Brand v6.1.0 Prism palette: `#FD7276` (Red Rocks) accent on `#001970` (navy) floor (Decisions 147, 152, and 153: Colorado Startups characters are Hero Agents powered by AI) |
+| Design system | Light-only Brand v6.1.0 Prism palette: `#FD7276` (Red Rocks) accent on `#001970` (navy) floor (Decision 147: Hero Agents powered by AI; Decisions 152 and 153: Graviton Upland name lock and re-rendered assets) |
 | Site & data | `graviton-upland.coloradostartups.org` builds from `Colorado-Startups/website` (`region/`); this repo maintains `data/anchors.json`, `data/orgs.json`, and `data/region-boundary.json` |
 | Test locally | Fast checks only (under 30 seconds): dash/YAML/JSON validation before pushing |
 | Test in CI | `.github/workflows/ci.yml` calls Bastion `ci-standard.yml` (`ci / ci-ok` + `DCO`) |

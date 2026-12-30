@@ -7,13 +7,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this when a regional fact, footprint figure, or source on `aeroplateau.co`
+        Use this when a regional fact, footprint figure, or source on `graviton-upland.coloradostartups.org`
         or in this repository should be updated or verified.
   - type: input
     id: location
     attributes:
       label: Page or file
-      description: Where the claim appears, for example README.md or https://aeroplateau.co/.
+      description: Where the claim appears, for example README.md or https://graviton-upland.coloradostartups.org/.
       placeholder: README.md
     validations: { required: true }
   - type: dropdown

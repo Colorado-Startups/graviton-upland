@@ -1,5 +1,5 @@
 name: Add your organisation
-description: Put a command, base, airport, university, institution, company or startup on the Aero Plateau map.
+description: Put a command, base, airport, university, institution, company or startup on the Graviton Upland map.
 title: "[org] "
 labels: ["data"]
 type: Task
@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Each organisation on aeroplateau.co needs one public source that says
+        Each organisation on graviton-upland.coloradostartups.org needs one public source that says
         what it does and where. A maintainer verifies the source before it goes live.
   - type: input
     id: name

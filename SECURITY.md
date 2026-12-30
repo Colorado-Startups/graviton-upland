@@ -2,16 +2,16 @@
 
 | Report | Where |
 | --- | --- |
-| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/aero-plateau/security/advisories/new) |
+| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/graviton-upland/security/advisories/new) |
 | Email | info@coloradostartups.org |
-| Machine-readable | [`https://aeroplateau.co/.well-known/security.txt`](https://aeroplateau.co/.well-known/security.txt) (RFC 9116, planned with the site launch) |
+| Machine-readable | [`https://graviton-upland.coloradostartups.org/.well-known/security.txt`](https://graviton-upland.coloradostartups.org/.well-known/security.txt) (RFC 9116) |
 | Never | A public issue |
 
 No bounty. Acknowledgement within seven days is the goal.
 
 ## Risks
 
-Aero Plateau (`aeroplateau.co`) is public regional documentation and data (built from `Colorado-Startups/website`): no user accounts, data-storing forms, or credentials in normal operation.
+Graviton Upland (`graviton-upland.coloradostartups.org`) is public regional documentation and data (built from `Colorado-Startups/website`): no user accounts, data-storing forms, or credentials in normal operation.
 
 | Realistic risk, in order | Guard |
 | --- | --- |

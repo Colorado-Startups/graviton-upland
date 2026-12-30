@@ -11,7 +11,7 @@ flowchart LR
   M --> W["Live site builds from Colorado-Startups/website"]
 ```
 
-Aero Plateau (`aeroplateau.co`) is open to everyone. Corrections, sources, organisations, tooling fixes and good questions all count. You do not need to be an engineer to help.
+Graviton Upland (`graviton-upland.coloradostartups.org`) is open to everyone. Corrections, sources, organisations, tooling fixes and good questions all count. You do not need to be an engineer to help.
 
 Active work is tracked on [Board #25](https://github.com/orgs/Colorado-Startups/projects/25).
 
@@ -41,4 +41,4 @@ Issues labelled `good first issue` are a good place to start.
 
 ## Who decides
 
-Paul (`@paul-co-startups`), founder of Colorado Startups, sets the product and the vision. The maintainers review and merge. A pull request merges when `ci / ci-ok` and `DCO` pass and a maintainer has read the whole diff. Disagreement goes to [Discussions](https://github.com/Colorado-Startups/aero-plateau/discussions), and Paul makes the final call on product and vision.
+Paul (`@paul-co-startups`), founder of Colorado Startups, sets the product and the vision. The maintainers review and merge. A pull request merges when `ci / ci-ok` and `DCO` pass and a maintainer has read the whole diff. Disagreement goes to [Discussions](https://github.com/Colorado-Startups/graviton-upland/discussions), and Paul makes the final call on product and vision.
